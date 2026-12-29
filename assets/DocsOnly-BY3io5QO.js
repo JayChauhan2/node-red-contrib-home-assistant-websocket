@@ -1,0 +1,1 @@
+import{_ as e,h as t,t as n,u as r}from"./app-AXOGY63U.js";var i={},a={class:`docs-only`};function o(n,i){return t(),r(`div`,a,[e(n.$slots,`default`)])}var s=n(i,[[`render`,o]]);export{s as default};
